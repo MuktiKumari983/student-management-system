@@ -8,7 +8,7 @@ public class LoginService {
         students.add(new Student("riya@college.edu", "pass456"));
         students.add(new Student("aman@college.edu", "secure789"));
     }
-    public void registerStudent(Student student){
+    public void registerStudentStudent(Student student){
         if(student!=null){
             students.add(student);
         }
