@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+</head>
+<body>
+<h1>Student Management System</h1>
+<button onclick="getStudent()">View Student</button>
+<div id="result"></div>
+<script>
+    function getStudent(){
+    fetch("http://localhost:8080/api/students/101")
+    .then(response=>response.json())
+    .then(student=>{
+    document.getElementById("result").innerHTML =
+                        "ID: " + student.id + "<br>" +
+                        "Name: " + student.name + "<br>" +
+                        "Course: " + student.course;
+                })
+                .catch(error => {
+                    console.log("Error:", error);
+                });
+        }
+</script>
+</body>
+</html>
